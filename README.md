@@ -23,7 +23,7 @@ A full-featured project management system built with Laravel.
 
 ### 1. Clone and install
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/ArooJ-fatima0301/Project-Management-System>
 cd project-management-system
 composer install
 npm install
